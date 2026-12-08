@@ -1,0 +1,11 @@
+name: NetherStarVanish
+version: 1.0.0
+main: com.example.netherstar.NetherStarPlugin
+api-version: '1.21'
+author: Kamu
+description: Right-click Nether Star untuk efek darkness + sound ke semua pemain, dan toggle vanish.
+
+permissions:
+  nethervanish.use:
+    description: Boleh memakai Nether Star
+    default: op
